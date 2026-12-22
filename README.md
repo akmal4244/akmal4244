@@ -29,6 +29,22 @@ Outside office hours I build SaaS products, AI tools and automation in Bahasa Me
 
 ---
 
+## Public AI Skills
+
+Free and open source (MIT). They work with Claude Code, Codex, Gemini CLI, Cursor and other agents.
+
+| Skill | What it does | Install |
+|-------|--------------|---------|
+| [MarvisVideo](https://github.com/akmal4244/MarvisVideo) | Vertical videos from script to finished file: voice, subtitles, 3D motion | See README |
+| [MarvisSlide](https://github.com/akmal4244/MarvisSlide) | Modern HTML slides with 3D, charts and quizzes ([live demo](https://akmal4244.github.io/MarvisSlide/)) | See README |
+| [MarvisBM](https://github.com/akmal4244/MarvisBM) | Writes and proofreads standard Malaysian Malay | `npx skills add akmal4244/MarvisBM -g` |
+| [MarvisAkademik](https://github.com/akmal4244/MarvisAkademik) | Academic writing coach: outlines, reviews, APA and Harvard | `npx skills add akmal4244/MarvisAkademik -g` |
+| [MarvisUI](https://github.com/akmal4244/MarvisUI) | Design system for web apps, dashboards and slides | `npx skills add akmal4244/MarvisUI -g` |
+
+Full collection: [MarvisSkills](https://github.com/akmal4244/MarvisSkills)
+
+---
+
 ## Tech Stack
 
 ### Languages
@@ -70,45 +86,47 @@ Outside office hours I build SaaS products, AI tools and automation in Bahasa Me
 
 ## Main Systems
 
+Names without a link do not have a public repository.
+
 ### Government Systems
 
 | System | Tech | What it does |
 |--------|------|--------------|
-| [AuditMe](https://github.com/akmal4244/AuditMe) | Laravel, Tailwind, MySQL | Internal audit management system for Unit Audit Dalam, KPT — [auditme.akmalmarvis.com](https://auditme.akmalmarvis.com) |
-| [AnalisisMe](https://github.com/akmal4244/AnalisisMe) | Laravel, Tailwind, MySQL | CLK training data analysis system for ICT BPSM, KPM |
-| [UjianMe](https://github.com/akmal4244/UjianMe) | Laravel, Tailwind | Online examination and assessment platform — question bank, applications and analysis |
-| [ictbpsm](https://github.com/akmal4244/ictbpsm) | PHP, MySQL | Internal ICT management system for BPSM — assets, accounts, access and licences |
+| **AuditMe** | Laravel, Tailwind, MySQL | Internal audit management system for Unit Audit Dalam, KPT — [auditme.akmalmarvis.com](https://auditme.akmalmarvis.com) |
+| **AnalisisMe** | Laravel, Tailwind, MySQL | CLK training data analysis system for ICT BPSM, KPM |
+| **UjianMe** | Laravel, Tailwind | Online examination and assessment platform — question bank, applications and analysis |
+| **ictbpsm** | PHP, MySQL | Internal ICT management system for BPSM — assets, accounts, access and licences |
 | [dashboard-bpsm](https://github.com/akmal4244/dashboard-bpsm) | PHP | Human resource dashboard for BPSM senior management |
-| [SistemFail](https://github.com/akmal4244/SistemFail) | PHP 8, MySQL, Tailwind | Physical file records system for BPSM, KPM — staff files and classified general files, with loan requests and multi-role access — [sistemfail.akmalmarvis.com](https://sistemfail.akmalmarvis.com) |
-| [BeraturMe](https://github.com/akmal4244/BeraturMe) | Web | Service queue and turn-scheduling system for BPSM, KPM (rebuild of eBeratur BPSM) — [beraturme.akmalmarvis.com](https://beraturme.akmalmarvis.com) |
-| [e-beratur](https://github.com/akmal4244/e-beratur) | JavaScript | Original eBeratur BPSM service queue system — e-beratur.akmalmarvis.com |
-| [SistemSTK](https://github.com/akmal4244/SistemSTK) | Laravel | Vehicle booking system |
-| [SistemBerpusatBPSM](https://github.com/akmal4244/SistemBerpusatBPSM) | PHP | Centralised internal systems portal |
-| [DirektoriMe](https://github.com/akmal4244/DirektoriMe) | PHP | Staff directory and user profile system |
+| **SistemFail** | PHP 8, MySQL, Tailwind | Physical file records system for BPSM, KPM — staff files and classified general files, with loan requests and multi-role access — [sistemfail.akmalmarvis.com](https://sistemfail.akmalmarvis.com) |
+| **BeraturMe** | Web | Service queue and turn-scheduling system for BPSM, KPM (rebuild of eBeratur BPSM) — [beraturme.akmalmarvis.com](https://beraturme.akmalmarvis.com) |
+| **e-beratur** | JavaScript | Original eBeratur BPSM service queue system — e-beratur.akmalmarvis.com |
+| **SistemSTK** | Laravel | Vehicle booking system |
+| **SistemBerpusatBPSM** | PHP | Centralised internal systems portal |
+| **DirektoriMe** | PHP | Staff directory and user profile system |
 
 ### Web & SaaS Platforms
 
 | System | Tech | What it does |
 |--------|------|--------------|
-| [BelajarMe](https://github.com/akmal4244/BelajarMe) | Laravel 12, Tailwind v4 | AI learning platform in Bahasa Melayu, with a built-in AI content studio — [belajarme.com](https://belajarme.com) |
+| **BelajarMe** | Laravel 12, Tailwind v4 | AI learning platform in Bahasa Melayu, with a built-in AI content studio — [belajarme.com](https://belajarme.com) |
 | [ChatMe](https://github.com/akmal4244/ChatMe) | Laravel 12 | Multi-tenant AI chatbot SaaS with an embeddable widget and public API |
-| [TulisMe](https://github.com/akmal4244/TulisMe) | Laravel, Tailwind | AI prompt library in Bahasa Melayu |
-| [ThePaduPro](https://github.com/akmal4244/ThePaduPro) | PHP | Bilingual Shopee affiliate product catalogue with an admin panel |
-| [PelaburanMe](https://github.com/akmal4244/PelaburanMe) | PHP | Investment management system |
-| [University](https://github.com/akmal4244/University) | PHP | Marvis University learning platform |
+| **TulisMe** | Laravel, Tailwind | AI prompt library in Bahasa Melayu |
+| **ThePaduPro** | PHP | Bilingual Shopee affiliate product catalogue with an admin panel |
+| **PelaburanMe** | PHP | Investment management system |
+| **University** | PHP | Marvis University learning platform |
 
 ### AI & Automation
 
 | System | Tech | What it does |
 |--------|------|--------------|
-| [MarvisMe](https://github.com/akmal4244/MarvisMe) | Node.js, React | Jarvis-style AI voice assistant in Bahasa Melayu |
-| [TradingMe](https://github.com/akmal4244/TradingMe) | Python, Moomoo OpenD | Trading automation with a BM dashboard and dry-run / paper / live guards |
-| [OpenMarvis](https://github.com/akmal4244/OpenMarvis) | TypeScript | Multi-model desktop AI coding assistant |
+| **MarvisMe** | Node.js, React | Jarvis-style AI voice assistant in Bahasa Melayu |
+| **TradingMe** | Python, Moomoo OpenD | Trading automation with a BM dashboard and dry-run / paper / live guards |
+| **OpenMarvis** | TypeScript | Multi-model desktop AI coding assistant |
 | [ThreadsMe](https://github.com/akmal4244/ThreadsMe) | Node.js | Threads content automation for affiliate marketing |
-| [FacebookMe](https://github.com/akmal4244/FacebookMe) | Python, Selenium | Facebook marketing automation tool |
-| [RestorasiFoto](https://github.com/akmal4244/RestorasiFoto) | React, Vite, Gemini | AI photo restoration app |
+| **FacebookMe** | Python, Selenium | Facebook marketing automation tool |
+| **RestorasiFoto** | React, Vite, Gemini | AI photo restoration app |
 
-> And 20+ more — see the [full repository list](https://github.com/akmal4244?tab=repositories). Each web system is hosted on its own akmalmarvis.com subdomain.
+> And 20+ more — see the [public repository list](https://github.com/akmal4244?tab=repositories). Each web system is hosted on its own akmalmarvis.com subdomain.
 
 ---
 
