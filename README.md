@@ -29,19 +29,17 @@ Outside office hours I build SaaS products, AI tools and automation in Bahasa Me
 
 ---
 
-## Public AI Skills
+## AI Skills
 
-Free and open source (MIT). They work with Claude Code, Codex, Gemini CLI, Cursor and other agents.
+Skills I built for daily work with Claude Code, Codex and other AI agents. The repositories are private.
 
-| Skill | What it does | Install |
-|-------|--------------|---------|
-| [MarvisVideo](https://github.com/akmal4244/MarvisVideo) | Vertical videos from script to finished file: voice, subtitles, 3D motion | See README |
-| [MarvisSlide](https://github.com/akmal4244/MarvisSlide) | Modern HTML slides with 3D, charts and quizzes ([live demo](https://akmal4244.github.io/MarvisSlide/)) | See README |
-| [MarvisBM](https://github.com/akmal4244/MarvisBM) | Writes and proofreads standard Malaysian Malay | `npx skills add akmal4244/MarvisBM -g` |
-| [MarvisAkademik](https://github.com/akmal4244/MarvisAkademik) | Academic writing coach: outlines, reviews, APA and Harvard | `npx skills add akmal4244/MarvisAkademik -g` |
-| [MarvisUI](https://github.com/akmal4244/MarvisUI) | Design system for web apps, dashboards and slides | `npx skills add akmal4244/MarvisUI -g` |
-
-Full collection: [MarvisSkills](https://github.com/akmal4244/MarvisSkills)
+| Skill | What it does |
+|---|---|
+| MarvisVideo | Vertical videos from script to finished file: voice, subtitles, 3D motion |
+| MarvisSlide | Modern HTML slides with 3D, charts and quizzes |
+| MarvisBM | Writes and proofreads standard Malaysian Malay |
+| MarvisAkademik | Academic writing coach: outlines, reviews, APA and Harvard |
+| MarvisUI | Design system for web apps, dashboards and slides |
 
 ---
 
